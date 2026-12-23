@@ -31,7 +31,7 @@ requirements:
     - autoconf
     - automake
     - make
-    - pkg-config
+    - pkgconfig
   host:
     - kernel-headers_${{ target_platform }}
 
